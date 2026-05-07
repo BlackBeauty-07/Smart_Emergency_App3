@@ -1,0 +1,1 @@
+The UKZN Westville Smart Emergency Response System is a native Android mobile application designed to enhance campus safety at the University of KwaZulu-Natal Westville Campus. The app enables students and staff to report, track and manage emergency incidents in real time using AI-powered severity classification and modern mobile cloud technologies.
